@@ -1,0 +1,9 @@
+{
+  "name": "snake-web-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Snake game website with a built-in Node web server and saved game history.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Arena</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Classic arcade, saved online</p>
+          <h1>Snake Arena</h1>
+          <p class="intro">
+            Play snake in your browser, keep your best score, and save your recent matches on the server.
+          </p>
+          <div class="stats">
+            <div class="stat-card">
+              <span class="stat-label">Current Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Best Score</span>
+              <strong id="best-score">0</strong>
+            </div>
+          </div>
+          <div class="actions">
+            <button id="start-button" class="primary">Start Game</button>
+            <p id="status-message" class="status-message">Press Start, then use arrow keys or WASD.</p>
+          </div>
+        </div>
+        <div class="game-shell">
+          <canvas id="game" width="400" height="400" aria-label="Snake game board"></canvas>
+        </div>
+      </section>
+
+      <section class="history-panel">
+        <div class="history-header">
+          <h2>Saved Matches</h2>
+          <p>Your latest scores are stored in the web server data file.</p>
+        </div>
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
